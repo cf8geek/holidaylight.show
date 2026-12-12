@@ -9,7 +9,7 @@ Repairs in progress; partially-working lights have been scheduled 5pm-9pm every 
 
 - **Runtime:** about 14 minutes
 - **Address:** 3920 8th Street, Des Moines, IA 50313
-- **Google Maps:** [click here](https://www.google.com/maps/place/3920+8th+St,+Des+Moines,+IA+50313/).
+- **Google Maps:** [click here](https://address.holidaylight.show/).
 - **Radio Frequency:** 106.7 FM
 
 &nbsp;  

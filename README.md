@@ -4,7 +4,7 @@ This page provides information about the Holiday Light Show.
 
 ### Information:
 
-The 2026 Q4 Holiday season is turning out worse than expected so far.  
+The 2026 Q4 Holiday season prep turned out worse than expected.  
 However, repairs have been completed.  
 
 - **Runtime:** about 14 minutes

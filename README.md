@@ -16,4 +16,7 @@ However, repairs have been completed.
 &nbsp;  
 Last updated: 2026-12-17
 
-You can [contact me](https://r.ageek.us/mnbWuX) if you have questions, concerns, etc.
+You can [contact me](https://r.ageek.us/mnbWuX) if you have questions, concerns, etc.  
+&nbsp;  
+&nbsp;  
+**NOTE:** It has recently come to my attention that I am one of the few in the area that writes my own sequences. I do not use sequences created by others, and do not use AI in my sequencing or setup processes.

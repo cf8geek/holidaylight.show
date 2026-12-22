@@ -12,6 +12,10 @@ However, repairs have been completed.
 - **Google Maps:** [click here](https://address.holidaylight.show/).
 - **Radio Frequency:** 106.7 FM
 - **Schedule:** 5pm-9pm every day the rest of 2026. (17:00-21:00)
+&nbsp;
+
+**Previews:** [Requiem Fifth](https://r.ageek.us/JVvB0z), [First Snow](https://r.ageek.us/49VH2q).
+
 
 &nbsp;  
 Last updated: 2026-12-19
